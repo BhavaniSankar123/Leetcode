@@ -123,6 +123,7 @@
 | [2324-find-triangular-sum-of-an-array](https://github.com/BhavaniSankar123/Leetcode/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2485-find-the-pivot-integer](https://github.com/BhavaniSankar123/Leetcode/tree/master/2485-find-the-pivot-integer) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/BhavaniSankar123/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
+| [3622-check-divisibility-by-digit-sum-and-product](https://github.com/BhavaniSankar123/Leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## Simulation
 |  |
 | ------- |
