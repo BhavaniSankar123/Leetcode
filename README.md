@@ -83,6 +83,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/BhavaniSankar123/Leetcode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/BhavaniSankar123/Leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/BhavaniSankar123/Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/BhavaniSankar123/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [1025-divisor-game](https://github.com/BhavaniSankar123/Leetcode/tree/master/1025-divisor-game) |
@@ -112,6 +113,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/BhavaniSankar123/Leetcode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/BhavaniSankar123/Leetcode/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/BhavaniSankar123/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/BhavaniSankar123/Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/BhavaniSankar123/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/BhavaniSankar123/Leetcode/tree/master/0258-add-digits) |
@@ -207,4 +209,8 @@
 | [0292-nim-game](https://github.com/BhavaniSankar123/Leetcode/tree/master/0292-nim-game) |
 | [1025-divisor-game](https://github.com/BhavaniSankar123/Leetcode/tree/master/1025-divisor-game) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/BhavaniSankar123/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/BhavaniSankar123/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
