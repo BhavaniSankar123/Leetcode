@@ -35,6 +35,7 @@
 | [2833-furthest-point-from-origin](https://github.com/BhavaniSankar123/Leetcode/tree/master/2833-furthest-point-from-origin) |
 | [3396-valid-word](https://github.com/BhavaniSankar123/Leetcode/tree/master/3396-valid-word) |
 | [3612-process-string-with-special-operations-i](https://github.com/BhavaniSankar123/Leetcode/tree/master/3612-process-string-with-special-operations-i) |
+| [3894-traffic-signal-color](https://github.com/BhavaniSankar123/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -124,6 +125,7 @@
 | [2485-find-the-pivot-integer](https://github.com/BhavaniSankar123/Leetcode/tree/master/2485-find-the-pivot-integer) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/BhavaniSankar123/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/BhavaniSankar123/Leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3894-traffic-signal-color](https://github.com/BhavaniSankar123/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -135,6 +137,7 @@
 | [3222-find-the-winning-player-in-coin-game](https://github.com/BhavaniSankar123/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3612-process-string-with-special-operations-i](https://github.com/BhavaniSankar123/Leetcode/tree/master/3612-process-string-with-special-operations-i) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/BhavaniSankar123/Leetcode/tree/master/3653-xor-after-range-multiplication-queries-i) |
+| [3894-traffic-signal-color](https://github.com/BhavaniSankar123/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
