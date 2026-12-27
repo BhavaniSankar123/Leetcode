@@ -72,6 +72,7 @@
 | ------- |
 | [0136-single-number](https://github.com/BhavaniSankar123/Leetcode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/BhavaniSankar123/Leetcode/tree/master/0231-power-of-two) |
+| [0338-counting-bits](https://github.com/BhavaniSankar123/Leetcode/tree/master/0338-counting-bits) |
 | [0756-pyramid-transition-matrix](https://github.com/BhavaniSankar123/Leetcode/tree/master/0756-pyramid-transition-matrix) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/BhavaniSankar123/Leetcode/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Divide and Conquer
@@ -86,6 +87,7 @@
 | [0070-climbing-stairs](https://github.com/BhavaniSankar123/Leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/BhavaniSankar123/Leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/BhavaniSankar123/Leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0338-counting-bits](https://github.com/BhavaniSankar123/Leetcode/tree/master/0338-counting-bits) |
 | [1025-divisor-game](https://github.com/BhavaniSankar123/Leetcode/tree/master/1025-divisor-game) |
 ## Hash Table
 |  |
